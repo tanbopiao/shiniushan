@@ -1,0 +1,13 @@
+{
+  "schema": "shiniushan-manifest/1.0",
+  "locked": true,
+  "note": "石牛山资产包确权清单模板。26 项资产原件与逐件 SHA256 哈希存于宗源侧云盘归档体系（六类目录 26 项全数入库，锁档状态 FINAL_LOCKED）；本模板只定结构与口径，不代替云盘侧哈希清单。sha256 字段填入 64 位十六进制哈希后，可用 verify_manifest.py 校验。",
+  "categories": {
+    "核心文档": {"expected": 3, "items": []},
+    "关键帧视觉资产": {"expected": 10, "items": []},
+    "短视频封面": {"expected": 3, "items": []},
+    "招商PPT配图": {"expected": 3, "items": []},
+    "商用海报延展": {"expected": 6, "items": []},
+    "归档确权信息": {"expected": 1, "items": []}
+  }
+}

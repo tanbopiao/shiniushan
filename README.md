@@ -14,3 +14,18 @@
 ## Usage
 
 本仓为文档/设计稿集合，无需安装，直接浏览文件即可。
+
+## 确权校验器（V1.0，加法式新增）
+
+锁档资产一字未动，仅新增两件机器可读工具，使「逐件 SHA256 哈希入册」的口径可执行：
+
+- `assets_manifest.template.json`：六类 26 项确权清单模板（schema `shiniushan-manifest/1.0`），只定结构与口径；哈希值以宗源侧云盘归档清单为准，本模板不代替、不伪造。
+- `verify_manifest.py`：确权校验器（Python >= 3.7 标准库，零依赖）——结构校验（六类/计数/哈希格式）＋`--verify-dir` 逐件哈希复核（缺失/多余/篡改逐条列出，退出码非零）；只读清单与资产，绝不改写被锁档文件。
+
+```bash
+python3 verify_manifest.py assets_manifest.template.json            # 结构校验
+python3 verify_manifest.py 清单.json --verify-dir 资产根目录         # 哈希复核
+python3 -m unittest discover -v                                     # 10 项测试
+```
+
+证据边界不变：本工具校验的是「交给它的清单与文件」，不声称持有 26 项资产本身。
