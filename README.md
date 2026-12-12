@@ -2,6 +2,7 @@
 
 > 道统算子谱 · 金匮位首例实盘 ｜ 确权标识 Ω₀⊂⊙∞⊂Ω｜DID-BR-000002
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 金匮（档案快照冷备，只增不覆盖）的第一个业务实体案例：
 
 - **六大类 26 项资产**：核心文档（踏勘作业手册、全域价值推演报告、双版终稿白皮书）3 份；关键帧视觉资产 10 张；短视频封面 3 张；招商 PPT 配图 3 张；商用海报延展 6 张；归档确权信息（SHA256 哈希 + 资产目录索引）。
@@ -48,3 +49,15 @@ python3 -m unittest discover -v                                     # 10 项测�
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is shiniushan?**
+shiniushan · 石牛山亿年古陆自愈康养资产包 V1.0 (shiniushan) — 金匮（档案快照冷备，只增不覆盖）的第一个业务实体案例：. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
